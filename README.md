@@ -1,62 +1,39 @@
-# 👋 Hi, I'm Ali Nagi (Azmov7H)
+# Ali Nagy
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+%2F+Next.js+Specialist;Building+Modern+Web+Apps;Clean+UI+%2B+Scalable+Architecture" />
-</p>
+**Full Stack Developer** | Next.js, React, Node.js, TypeScript
+Founder at Avyra | Cairo, Egypt
 
----
-
-## 🚀 About Me
-
-* 💻 Frontend Developer focused on **modern web applications**
-* 🧠 Passionate about **UI/UX + performance + scalability**
-* ⚡ Building **dashboards, SaaS systems, and business apps**
-* 🔍 Always learning and pushing code quality to the next level
+I build web applications end to end: the interface, the API, the database, and the deployment that keeps them running.
 
 ---
 
-## 🧰 Tech Stack
+## About
 
-### 🎨 Frontend
+- Full Stack Developer working mainly in TypeScript, with Next.js and React on the front end and Node.js on the back end.
+- Founder and Full Stack Developer at Avyra since March 2026, where I own the product from design through deployment and monitoring.
+- Focused on interfaces that stay fast with real data, and codebases that stay simple enough to maintain.
+- Currently building a portfolio platform with a MongoDB-backed admin dashboard, alongside performance and reliability work on the applications I maintain.
+
+## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,redis,git,github,docker,linux&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, Redis, Git, GitHub, Docker, Linux" />
 </p>
 
-### ⚙️ Backend (Basic Knowledge)
+## Selected projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Makhzanko](https://github.com/Azmov7H/Makhzanko) | SaaS platform for inventory, sales and accounting management for small and medium businesses. | TypeScript |
+| [Jammaz-System](https://github.com/Azmov7H/Jammaz-System) | Warehouse management system with permissions for every role, from owner and manager to cashier. | JavaScript |
+| [az-store](https://github.com/Azmov7H/az-store) | Online shoe store with an admin panel for orders, sales and visitor tracking. | TypeScript |
+| [QuantumDesk](https://github.com/Azmov7H/QuantumDesk) | Community platform for physicists: publishing, discussions and reports. | JavaScript |
+
+## Contact
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+  <a href="mailto:alihak31328@gmail.com"><img src="https://img.shields.io/badge/Email-alihak31328%40gmail.com-informational?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/201203692119"><img src="https://img.shields.io/badge/WhatsApp-%2B20%20120%20369%202119-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/ali-nagy-93742a260"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Nagy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ali-liart-seven.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ali--liart--seven.vercel.app-black?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=Azmov7H&show_icons=true&theme=tokyonight&hide_border=true&v=1" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azmov7H&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
----
-
-## 🔥 Featured Projects
-
-* 🛒 E-Commerce Platform (Next.js + API Integration)
-* 🎬 Movie App (Dynamic Data + Clean UI)
-* 📰 News App (Real-time API + Responsive Design)
-
----
-
-## 🌐 Connect With Me
-
-<p>
-  <a href="https://github.com/Azmov7H"><img src="https://skillicons.dev/icons?i=github" /></a>
-  <!-- Add LinkedIn / Portfolio here -->
-</p>
-
----
-
-## ⚡ Fun Fact
-
-> I don’t just write code… I build experiences.
