@@ -36,5 +36,5 @@ I build web applications end to end: the interface, the API, the database, and t
   <a href="mailto:alihak31328@gmail.com"><img src="https://img.shields.io/badge/Email-alihak31328%40gmail.com-informational?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/201203692119"><img src="https://img.shields.io/badge/WhatsApp-%2B20%20120%20369%202119-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="https://www.linkedin.com/in/ali-nagy-93742a260"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Nagy-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://ali-liart-seven.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ali--liart--seven.vercel.app-black?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ali-nagy-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ali--nagy--portfolio.vercel.app-black?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </p>
