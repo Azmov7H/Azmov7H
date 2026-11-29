@@ -1,6 +1,7 @@
 # Ali Nagy
 
 **Full Stack Developer** | Next.js, React, Node.js, TypeScript
+
 Founder at Avyra | Cairo, Egypt
 
 I build web applications end to end: the interface, the API, the database, and the deployment that keeps them running.
