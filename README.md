@@ -25,7 +25,7 @@ I build web applications end to end: the interface, the API, the database, and t
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
-| [Avyra](https://github.com/Azmov7H/c0c-fr) | The web app for Avyra, my content engine for video creators: an idea becomes a script, thumbnail, audio and a publishing plan, with roles for editors and designers. Server-side auth (BFF), CSP, Sentry, Vitest + Playwright suites, CI. | Next.js, TypeScript | [avyra-an.vercel.app](https://avyra-an.vercel.app) |
+| [Avyra](https://github.com/Azmov7H/avyra-web) | The web app for Avyra, my content engine for video creators: an idea becomes a script, thumbnail, audio and a publishing plan, with roles for editors and designers. Server-side auth (BFF), CSP, Sentry, Vitest + Playwright suites, CI. | Next.js, TypeScript | [avyra-an.vercel.app](https://avyra-an.vercel.app) |
 | [Makhzanko](https://github.com/Azmov7H/Makhzanko) | SaaS platform for inventory, sales and accounting management for small and medium businesses, with a Rust API ([makhzanko-api](https://github.com/Azmov7H/makhzanko-api)). Arabic RTL. | Next.js, TypeScript, Rust | [makhzanko.vercel.app](https://makhzanko.vercel.app) |
 | [Jammaz-System](https://github.com/Azmov7H/Jammaz-System) | Warehouse management system with permissions for every role, from owner and manager to cashier, plus purchasing, invoices and financial reports. | Next.js, JavaScript | — |
 | [QuantumDesk](https://github.com/Azmov7H/QuantumDesk) | Community platform for physicists: publishing, discussions and reports. | Next.js, JavaScript | [quantum-desk.vercel.app](https://quantum-desk.vercel.app) |
