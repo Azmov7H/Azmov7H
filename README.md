@@ -10,25 +10,28 @@ I build web applications end to end: the interface, the API, the database, and t
 
 ## About
 
-- Full Stack Developer working mainly in TypeScript, with Next.js and React on the front end and Node.js on the back end.
+- Full Stack Developer working mainly in TypeScript, with Next.js and React on the front end, and Node.js and Rust on the back end.
 - Founder and Full Stack Developer at Avyra since March 2026, where I own the product from design through deployment and monitoring.
 - Focused on interfaces that stay fast with real data, and codebases that stay simple enough to maintain.
-- Currently building a portfolio platform with a MongoDB-backed admin dashboard, alongside performance and reliability work on the applications I maintain.
+- Currently building Avyra, a content engine for video creators, alongside the store and admin projects below.
 
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,redis,git,github,docker,linux&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, Redis, Git, GitHub, Docker, Linux" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,redis,rust,docker,git&perline=6" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, Redis, Rust, Docker, Git" />
 </p>
 
 ## Selected projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Makhzanko](https://github.com/Azmov7H/Makhzanko) | SaaS platform for inventory, sales and accounting management for small and medium businesses. | TypeScript |
-| [Jammaz-System](https://github.com/Azmov7H/Jammaz-System) | Warehouse management system with permissions for every role, from owner and manager to cashier. | JavaScript |
-| [az-store](https://github.com/Azmov7H/az-store) | Online shoe store with an admin panel for orders, sales and visitor tracking. | TypeScript |
-| [QuantumDesk](https://github.com/Azmov7H/QuantumDesk) | Community platform for physicists: publishing, discussions and reports. | JavaScript |
+| Project | What it is | Stack | Live |
+| --- | --- | --- | --- |
+| [Avyra](https://github.com/Azmov7H/c0c-fr) | The web app for Avyra, my content engine for video creators: an idea becomes a script, thumbnail, audio and a publishing plan, with roles for editors and designers. Server-side auth (BFF), CSP, Sentry, Vitest + Playwright suites, CI. | Next.js, TypeScript | [avyra-an.vercel.app](https://avyra-an.vercel.app) |
+| [Makhzanko](https://github.com/Azmov7H/Makhzanko) | SaaS platform for inventory, sales and accounting management for small and medium businesses, with a Rust API ([makhzanko-api](https://github.com/Azmov7H/makhzanko-api)). Arabic RTL. | Next.js, TypeScript, Rust | [makhzanko.vercel.app](https://makhzanko.vercel.app) |
+| [Jammaz-System](https://github.com/Azmov7H/Jammaz-System) | Warehouse management system with permissions for every role, from owner and manager to cashier, plus purchasing, invoices and financial reports. | Next.js, JavaScript | — |
+| [QuantumDesk](https://github.com/Azmov7H/QuantumDesk) | Community platform for physicists: publishing, discussions and reports. | Next.js, JavaScript | [quantum-desk.vercel.app](https://quantum-desk.vercel.app) |
+| [Neuron](https://github.com/Azmov7H/neuron) | Gamified, AI-assisted learning platform: an authenticated Next.js workspace with role-aware navigation, a command palette and live search. | Next.js, TypeScript, MongoDB | — |
+
+Some projects need their own backend and credentials to run, so they have no public demo. Each README explains how to run it locally.
 
 ## Contact
 
